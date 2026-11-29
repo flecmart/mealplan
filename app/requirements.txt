@@ -4,12 +4,12 @@ Flask-Migrate==4.1.0
 Flask-WTF==1.3.0
 psycopg2==2.9.13
 nltk==3.10.4
-selenium==4.53.0
+selenium==4.54.0
 Pillow==13.0.0
 recipe-scrapers==15.14.0
 todoist-api-python==4.0.1
 waitress==3.0.2
 celery[redis]==5.7.0
-redis==8.1.0
+redis==8.2.0
 cookidoo_api==0.19.0
 certifi>=2026.10.23
